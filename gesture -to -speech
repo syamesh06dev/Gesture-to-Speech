@@ -1,0 +1,6 @@
+project link 
+https://9000-firebase-studio-1764234413474.cluster-ys234awlzbhwoxmkkse6qo3fz6.cloudworkstations.dev/?monospaceUid=824242
+project description 
+The Gesture-to-Speech Conversion System is an innovative assistive technology designed to help individuals with speech and hearing impairments communicate more effectively. The primary goal of this project is to translate hand gestures into meaningful spoken language in real time.
+
+This system uses gesture recognition techniques to detect, interpret, and convert hand movements into speech outputs. A sensor device (such as a Flex Sensor, Accelerometer, Arduino, or Camera-based Vision System) captures the user’s hand gestures. The collected data is processed using machine learning algorithms or predefined gesture datasets. Once a gesture is identified, the system maps it to a relevant phrase or word and generates a corresponding audio output through a speaker or speech synthesizer.
